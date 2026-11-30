@@ -1,4 +1,14 @@
 
+## [0.6.58] - 2026-11-30
+
+
+### Chore
+
+- Update debian:stable-slim docker digest to a64d9db (#71)
+
+
+
+
 ## [0.6.57] - 2026-11-23
 
 
