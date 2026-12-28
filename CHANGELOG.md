@@ -1,4 +1,14 @@
 
+## [0.6.60] - 2026-12-28
+
+
+### Chore
+
+- Update debian:stable-slim docker digest to 09afc60 (#75)
+
+
+
+
 ## [0.6.59] - 2026-12-01
 
 
